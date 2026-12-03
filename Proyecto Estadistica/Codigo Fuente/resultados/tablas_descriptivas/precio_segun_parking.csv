@@ -1,0 +1,3 @@
+"Parking","Variable","Unidad","N_validos","Faltantes","Media","Mediana","Desviacion_estandar","Coeficiente_variacion_porcentaje","Q1","Q3","Minimo","Maximo"
+"Sin estacionamiento","Price(USD)","USD",529,0,57454.1716824197,31333.33,137084.808488945,238.598529009672,19333.33,51666.67,120,2520000
+"Con estacionamiento","Price(USD)","USD",2946,0,200288.779260014,111583.335,282070.169024775,140.831738086832,63333.33,226666.67,1833.33,3080000

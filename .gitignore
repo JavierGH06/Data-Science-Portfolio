@@ -1,0 +1,20 @@
+# Archivos de trabajo y temporales
+_template_render/
+~$*
+*.tmp
+
+# Archivos del CV, no forman parte del portafolio de proyectos
+CV_*.docx
+build_cv_harvard.py
+
+# Datasets grandes: usar Git LFS o almacenamiento externo
+Proyecto ML/all_meters_data.csv
+
+# Entornos y archivos generados
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/

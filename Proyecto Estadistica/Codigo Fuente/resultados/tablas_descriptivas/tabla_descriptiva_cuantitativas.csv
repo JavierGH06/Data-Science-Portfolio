@@ -1,0 +1,4 @@
+"Variable","Unidad","N_validos","Faltantes","Media","Mediana","Desviacion_estandar","Coeficiente_variacion_porcentaje","Q1","Q3","Minimo","Maximo"
+"Price(USD)","USD",3475,0,178545.036120863,96390,270070.362868871,151.261759350202,47208.335,200000,120,3080000
+"Area","m2",3475,0,108.036834532374,90,92.4631767642365,85.5848629446184,69,120,30,3600
+"Room","habitaciones",3475,0,2.07971223021583,2,0.758547477257273,36.4736748784976,2,2,0,5

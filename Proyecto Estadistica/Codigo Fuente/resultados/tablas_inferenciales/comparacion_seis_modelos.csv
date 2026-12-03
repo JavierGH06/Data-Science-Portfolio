@@ -1,0 +1,7 @@
+"Modelo","Descripcion","N","R2_ajustado"
+"M1","Precio y Area originales; con extremos",3475,0.415723551452428
+"M2","Precio y Area originales; sin extremos",3473,0.534661318654858
+"M3","log(Precio) y Area original; con extremos",3475,0.467028882067381
+"M4","log(Precio) y Area original; sin extremos",3473,0.497141527764693
+"M5","log(Precio) y log(Area); con extremos",3475,0.536343426495472
+"M6","log(Precio) y log(Area); sin extremos",3473,0.539665477218709

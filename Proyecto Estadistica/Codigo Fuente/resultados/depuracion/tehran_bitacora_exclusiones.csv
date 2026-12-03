@@ -1,0 +1,5 @@
+"id_fila_original","Area","Room","Parking","Warehouse","Elevator","Address","Price","Price(USD)","decision_calidad","motivo_decision"
+571,3.31e+09,2,TRUE,TRUE,TRUE,"Ostad Moein",3.31e+09,110333.33,"Excluir del conjunto analitico","Area incompatible con metros cuadrados; el valor correcto no puede recuperarse del archivo fuente"
+710,1.616e+10,3,TRUE,TRUE,TRUE,"Pasdaran",1.616e+10,538666.67,"Excluir del conjunto analitico","Area incompatible con metros cuadrados; el valor correcto no puede recuperarse del archivo fuente"
+1605,8.4e+09,2,TRUE,TRUE,TRUE,"Gheitarieh",8.7e+09,290000,"Excluir del conjunto analitico","Area incompatible con metros cuadrados; el valor correcto no puede recuperarse del archivo fuente"
+2803,2.55e+09,2,TRUE,TRUE,TRUE,"Central Janatabad",2.55e+09,85000,"Excluir del conjunto analitico","Area incompatible con metros cuadrados; el valor correcto no puede recuperarse del archivo fuente"
